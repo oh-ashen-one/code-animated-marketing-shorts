@@ -1,0 +1,318 @@
+{
+  "_doc": "Clip Farm daily shorts master lists. Features verified against https://clip-farm.com and https://clip-farm.com/docs on 2026-11-25. Edit lists here; pick.py reads this file. ids are stable keys used in HISTORY.jsonl.",
+  "rules": {
+    "window": 6,
+    "claude_framing": {
+      "probability_when_eligible": 0.6,
+      "cooldown_last_n": 2,
+      "max_in_last_3": 1
+    },
+    "good_weight": 1.6,
+    "never_used_style_weight": 1.2,
+    "bad_weight": 0.4
+  },
+  "features": [
+    {
+      "id": "content-rewards",
+      "name": "Content Rewards campaigns",
+      "proof": "Directly integrated with Content Rewards: 450+ live campaigns on one board, sorted by remaining budget; clip, submit, get paid per view.",
+      "mcp_ok": true
+    },
+    {
+      "id": "postiz",
+      "name": "Postiz auto-posting",
+      "proof": "Powered by Postiz: schedule clips to TikTok, Reels, Shorts, X from Clip Farm; drip out every 3 hours.",
+      "mcp_ok": false
+    },
+    {
+      "id": "live-watch",
+      "name": "Live Watch",
+      "proof": "Records the live Twitch stream (IRL, Just Chatting, Travel & Outdoors) and cuts its own drafts mid-stream; Creator/Pro.",
+      "mcp_ok": true
+    },
+    {
+      "id": "clip-alerts",
+      "name": "Clip Alerts",
+      "proof": "Email when viewers clip a Twitch moment way more than usual, in any game; up to six channels.",
+      "mcp_ok": false
+    },
+    {
+      "id": "secret-word",
+      "name": "Secret word clipping",
+      "proof": "Say your trigger phrase live and the farm clips 30s before and 30s after; Creator plan and above.",
+      "mcp_ok": false
+    },
+    {
+      "id": "memecut",
+      "name": "MemeCut editor",
+      "proof": "90+ reactions, auto-spliced or placed by hand.",
+      "mcp_ok": false
+    },
+    {
+      "id": "vod-search",
+      "name": "Plain-words VOD search",
+      "proof": "Describe the moment, export a 60s vertical.",
+      "mcp_ok": true
+    },
+    {
+      "id": "mcp",
+      "name": "Clip Farm MCP for Claude / Cursor",
+      "proof": "Connect https://app.clip-farm.com/mcp once, paste a link in chat, get a submittable clip back. Claude + MCP API: run the whole farm from a chat window.",
+      "mcp_ok": true
+    },
+    {
+      "id": "virality-score",
+      "name": "Virality Score ranking",
+      "proof": "The best moment is always first in the stack; every clip has a hype score.",
+      "mcp_ok": true
+    },
+    {
+      "id": "game-tuned",
+      "name": "Game-tuned detection",
+      "proof": "Trained modes for the big games: every Dark Souls + Elden Ring, every Call of Duty incl. BO7, Overwatch, Minecraft (deaths, totem clutches, advancements).",
+      "mcp_ok": false
+    },
+    {
+      "id": "gta6",
+      "name": "GTA 6 support",
+      "proof": "Homepage banner: 'Now supporting GTA 6'.",
+      "mcp_ok": true
+    },
+    {
+      "id": "any-content",
+      "name": "Not just games: podcasts, sports, music, IRL, Just Chatting",
+      "proof": "Pick the content type and the farm clips the most interesting parts; generic AI for podcasts, sports, music and more.",
+      "mcp_ok": true
+    },
+    {
+      "id": "facecam-crops",
+      "name": "Facecam-safe crops",
+      "proof": "Your reaction never leaves the frame; facecam kept in frame, 9:16.",
+      "mcp_ok": false
+    },
+    {
+      "id": "word-captions",
+      "name": "Word-level captions",
+      "proof": "Classic, Highlight or Pop, set once, applied everywhere; captions burned in.",
+      "mcp_ok": false
+    },
+    {
+      "id": "per-segment",
+      "name": "Per-segment control",
+      "proof": "Fast, Full AI or manual marks per time window.",
+      "mcp_ok": false
+    },
+    {
+      "id": "platforms-subonly",
+      "name": "Twitch, Kick & YouTube + sub-only VODs",
+      "proof": "Sub-only VODs included; connect Twitch once and the farm reads them like a subscriber.",
+      "mcp_ok": false
+    },
+    {
+      "id": "free-toolbox",
+      "name": "Free toolbox",
+      "proof": "Cutter, crop, compressor, MP3, audio cleanup.",
+      "mcp_ok": false
+    },
+    {
+      "id": "fair-billing",
+      "name": "Fair billing (credits back, credits never expire)",
+      "proof": "If a job fails, credits come back automatically; unused credits roll over and never expire.",
+      "mcp_ok": true
+    },
+    {
+      "id": "twitch-chat-burn",
+      "name": "Twitch chat burned onto clips",
+      "proof": "Plan feature: Twitch chat burned onto clips; marked Twitch clips.",
+      "mcp_ok": false
+    },
+    {
+      "id": "paste-link-core",
+      "name": "Paste a link, clips show up (core pipeline)",
+      "proof": "Stream ends. Clips show up. Paste your stream link; VOD in, submittable 9:16 captioned clip out, usually 8-15 clips per 3h stream within a few hours.",
+      "mcp_ok": true
+    }
+  ],
+  "angles": [
+    {
+      "id": "contrast-hook",
+      "name": "Contrast hook ('your AI does X... and you still do Y by hand?')"
+    },
+    {
+      "id": "numbered-tips",
+      "name": "Pain -> N numbered reasons/tips -> fix ('3 reasons your AI clips look AHH')"
+    },
+    {
+      "id": "educational-explainer",
+      "name": "Educational explainer / playbook"
+    },
+    {
+      "id": "myth-vs-fact",
+      "name": "Myth vs fact"
+    },
+    {
+      "id": "pov-skit",
+      "name": "POV skit (relatable creator moment)"
+    },
+    {
+      "id": "before-after",
+      "name": "Before/after split screen"
+    },
+    {
+      "id": "story",
+      "name": "Mini story / needle-in-a-haystack arc"
+    },
+    {
+      "id": "pause-challenge",
+      "name": "Pause-the-best-clip challenge (5s 60fps loop, one win frame)"
+    },
+    {
+      "id": "hot-take",
+      "name": "Hot take / unpopular opinion"
+    },
+    {
+      "id": "credibility-claim",
+      "name": "Credibility + numbered claim + payoff ('I posted 100+ clips and got 50K views')"
+    },
+    {
+      "id": "real-streamer-photo",
+      "name": "Real streamer photo hook (Speed, Kai Cenat, xQc...)"
+    },
+    {
+      "id": "two-character",
+      "name": "Two-character back-and-forth"
+    },
+    {
+      "id": "direct-callout",
+      "name": "Direct callout ('if you plan on streaming GTA 6, watch this')"
+    },
+    {
+      "id": "money-math",
+      "name": "Money math (views x payout, campaign budget on screen)"
+    },
+    {
+      "id": "stop-doing",
+      "name": "'Stop doing this' mistakes list"
+    },
+    {
+      "id": "speedrun-timer",
+      "name": "Speedrun / timer (VOD to posted clip on a running clock)"
+    },
+    {
+      "id": "infomercial-parody",
+      "name": "Fake infomercial / ad parody"
+    },
+    {
+      "id": "metaphor-world",
+      "name": "Soft metaphor world (e.g. 'your stream needs a password')",
+      "banned_note": "rejected 2026-11-21 Secret Word"
+    }
+  ],
+  "styles": [
+    {
+      "id": "claymation",
+      "name": "Claymation"
+    },
+    {
+      "id": "papercraft",
+      "name": "Pop-up papercraft diorama"
+    },
+    {
+      "id": "pixel-art",
+      "name": "16-bit pixel art arcade"
+    },
+    {
+      "id": "anime-cel",
+      "name": "Anime cel shading"
+    },
+    {
+      "id": "90s-cartoon",
+      "name": "90s Saturday-morning cartoon"
+    },
+    {
+      "id": "comic-panels",
+      "name": "Comic book panels / Ben-Day dots"
+    },
+    {
+      "id": "low-poly-3d",
+      "name": "Low-poly 3D (Roblox / Rec Room)"
+    },
+    {
+      "id": "chalkboard",
+      "name": "Chalkboard doodle classroom"
+    },
+    {
+      "id": "neon-synthwave",
+      "name": "Neon synthwave / outrun"
+    },
+    {
+      "id": "stop-motion-cutout",
+      "name": "Stop-motion paper cutout"
+    },
+    {
+      "id": "retro-vhs",
+      "name": "Retro 90s VHS infomercial / CRT"
+    },
+    {
+      "id": "watercolor",
+      "name": "Watercolor storybook"
+    },
+    {
+      "id": "ukiyo-e",
+      "name": "Ukiyo-e Japanese woodblock print"
+    },
+    {
+      "id": "risograph-zine",
+      "name": "Risograph punk-zine collage"
+    },
+    {
+      "id": "neon-arcade-popart",
+      "name": "Neon arcade game-show / sticker-bomb pop art"
+    },
+    {
+      "id": "glossy-3d-cg",
+      "name": "Glossy uncanny 3D CG"
+    },
+    {
+      "id": "rubber-hose",
+      "name": "1930s rubber-hose cartoon"
+    },
+    {
+      "id": "noir-graphic-novel",
+      "name": "Noir graphic novel (ink + one accent color)"
+    },
+    {
+      "id": "isometric-voxel",
+      "name": "Isometric voxel world"
+    },
+    {
+      "id": "felt-puppet",
+      "name": "Felt / plush puppet set"
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint technical drawing"
+    },
+    {
+      "id": "y2k-chrome",
+      "name": "Y2K chrome desktop UI"
+    },
+    {
+      "id": "stained-glass",
+      "name": "Stained glass"
+    },
+    {
+      "id": "brick-toy",
+      "name": "Toy brick stop-motion"
+    },
+    {
+      "id": "art-deco-poster",
+      "name": "Art deco travel poster"
+    },
+    {
+      "id": "painted-3d-town-ink",
+      "name": "Painted 3D town with ink-outline 2D characters",
+      "note": "mromidev/claude-animated-shorts look (pinned in the private skill repo). QA/contact-sheet scripts in that skill are an optional QA layer for any code-rendered short."
+    }
+  ]
+}
